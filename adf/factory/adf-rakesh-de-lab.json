@@ -1,0 +1,16 @@
+{
+	"name": "adf-rakesh-de-lab",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "southindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "8ac41edf-0f30-404e-8ff6-3fb47417cf2d",
+		"tenantId": "2ba05a9f-5794-439b-9a1c-f882e9edfcec"
+	}
+}

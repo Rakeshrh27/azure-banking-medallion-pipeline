@@ -1,0 +1,42 @@
+{
+	"name": "ds_Adls_DynamicParquet",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "ls_AdlsGen2_DataLake",
+			"type": "LinkedServiceReference"
+		},
+		"parameters": {
+			"p_Container": {
+				"type": "string"
+			},
+			"p_Folder": {
+				"type": "string"
+			},
+			"p_FileName": {
+				"type": "string"
+			}
+		},
+		"annotations": [],
+		"type": "Parquet",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"fileName": {
+					"value": "@dataset().p_FileName",
+					"type": "Expression"
+				},
+				"folderPath": {
+					"value": "@dataset().p_Folder",
+					"type": "Expression"
+				},
+				"fileSystem": {
+					"value": "@dataset().p_Container",
+					"type": "Expression"
+				}
+			},
+			"compressionCodec": "snappy"
+		},
+		"schema": []
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}
